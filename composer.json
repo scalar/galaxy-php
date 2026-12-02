@@ -31,7 +31,7 @@
   },
   "description": "The Scalar Galaxy is an example OpenAPI document to test OpenAPI tools and libraries. It's a fictional universe with fictional planets and fictional data.",
   "homepage": "https://github.com/scalar/galaxy-php",
-  "name": "scalar/galaxy-node",
+  "name": "scalar/galaxy-php",
   "require": {
     "php": ">=8.1",
     "php-http/discovery": "^1",
