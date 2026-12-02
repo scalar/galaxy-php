@@ -30,7 +30,8 @@
     "sort-packages": true
   },
   "description": "The Scalar Galaxy is an example OpenAPI document to test OpenAPI tools and libraries. It's a fictional universe with fictional planets and fictional data.",
-  "name": "scalar/galaxy-node",
+  "homepage": "https://github.com/scalar/galaxy-php",
+  "name": "scalar/galaxy-php",
   "require": {
     "php": ">=8.1",
     "php-http/discovery": "^1",
@@ -44,5 +45,9 @@
   },
   "suggest": {
     "psr/log": "Send the request log to a PSR-3 logger through the `logger` request option."
+  },
+  "support": {
+    "issues": "https://github.com/scalar/galaxy-php/issues",
+    "source": "https://github.com/scalar/galaxy-php"
   }
 }
