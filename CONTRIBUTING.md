@@ -68,7 +68,7 @@ To install from git, add the repository to your project's `composer.json` and re
 ```json
 {
   "repositories": [{ "type": "vcs", "url": "<repository url>" }],
-  "require": { "scalar/galaxy-node": "dev-main" }
+  "require": { "scalar/galaxy-php": "dev-main" }
 }
 ```
 
@@ -76,8 +76,8 @@ Or reference a local checkout:
 
 ```json
 {
-  "repositories": [{ "type": "path", "url": "/path/to/scalar/galaxy-node" }],
-  "require": { "scalar/galaxy-node": "*" }
+  "repositories": [{ "type": "path", "url": "/path/to/scalar/galaxy-php" }],
+  "require": { "scalar/galaxy-php": "*" }
 }
 ```
 

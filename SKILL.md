@@ -1,16 +1,16 @@
 ---
 name: scalar-galaxy-php-sdk
-description: "PHP SDK for Scalar Galaxy API. Use when writing PHP code that calls Scalar Galaxy API with the scalar/galaxy-node package: installing it, constructing and authenticating the client, and calling API operations."
+description: "PHP SDK for Scalar Galaxy API. Use when writing PHP code that calls Scalar Galaxy API with the scalar/galaxy-php package: installing it, constructing and authenticating the client, and calling API operations."
 ---
 
 # Scalar Galaxy PHP SDK
 
-Generated PHP client for Scalar Galaxy API, published as `scalar/galaxy-node`. Use the generated client instead of hand-writing HTTP requests.
+Generated PHP client for Scalar Galaxy API, published as `scalar/galaxy-php`. Use the generated client instead of hand-writing HTTP requests.
 
 ## Install
 
 ```sh
-composer require scalar/galaxy-node
+composer require scalar/galaxy-php
 ```
 
 ## Client setup and authentication

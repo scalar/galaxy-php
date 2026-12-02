@@ -25,7 +25,7 @@ The full API of this library can be found in [api.md](./api.md).
 ## Installation
 
 ```sh
-composer require scalar/galaxy-node
+composer require scalar/galaxy-php
 ```
 
 <br />
