@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/scalar/galaxy-php/compare/v0.2.0...v0.2.1) (2026-12-03)
+
+
+### Chores
+
+* **api:** update SDK repository content ([0783b02](https://github.com/scalar/galaxy-php/commit/0783b021757559cf88c5b31dedf061366b5b5cb4))
+
 ## [0.2.0](https://github.com/scalar/galaxy-php/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 
