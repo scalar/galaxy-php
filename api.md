@@ -149,10 +149,10 @@ Stars, moons, comets, the occasional rogue asteroid — if it glows or drifts th
 
 ```php
 $response = $client->celestialBodies->create(
-    name: 'Mars',
+    name: 'Phobos',
     atmosphere: [[]],
     creator: [],
-    description: 'The red planet',
+    description: 'Phobos is the larger and innermost of the two moons of Mars.',
     discoveredAt: new \DateTimeImmutable('1610-01-07T00:00:00Z'),
     failureCallbackURL: 'https://example.com/webhook',
     habitabilityIndex: 0.68,
@@ -161,7 +161,7 @@ $response = $client->celestialBodies->create(
     satellites: [['name' => 'Phobos']],
     successCallbackURL: 'https://example.com/webhook',
     tags: [''],
-    type: 'terrestrial',
+    type: 'moon',
     diameter: 22.2,
     orbit: [],
 );

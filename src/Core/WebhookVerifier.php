@@ -59,7 +59,7 @@ final class WebhookVerifier
      * @throws WebhookException
      */
     public static function verify(
-        // Redacted from stack traces on PHP 8.2+ (inert on 8.1): a failed delivery's exception is kept
+        // Redacted from stack traces: a failed delivery's exception is kept
         // as the service's `previous`, and an error tracker recording frame arguments would otherwise
         // store the signing secret for every forged or stale delivery an attacker sends.
         #[\SensitiveParameter]
