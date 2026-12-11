@@ -8,6 +8,7 @@ use Http\Discovery\Exception\NotFoundException;
 use Http\Discovery\Psr17FactoryDiscovery;
 use Http\Discovery\Psr18ClientDiscovery;
 use ScalarGalaxyNode\Core\BaseClient;
+use ScalarGalaxyNode\Core\Implementation\RequestLog;
 use ScalarGalaxyNode\Core\Implementation\StreamingHttpClient;
 use ScalarGalaxyNode\Core\Util;
 use ScalarGalaxyNode\Services\AuthenticationService;
@@ -89,6 +90,7 @@ class Client extends BaseClient
         ?string $openIDConnect = null,
         #[\SensitiveParameter]
         ?string $webhookSecret = null,
+        #[\SensitiveParameter]
         ?string $baseUrl = null,
         RequestOptions|array|null $requestOptions = null,
         Environment|string|null $environment = null,
@@ -203,6 +205,7 @@ class Client extends BaseClient
      */
     public function withOptions(
         RequestOptions|array|null $requestOptions = null,
+        #[\SensitiveParameter]
         ?string $baseUrl = null,
     ): static {
         $client = clone $this;
@@ -281,6 +284,9 @@ class Client extends BaseClient
                 $options->extraQueryParams = self::maskedValues($options->extraQueryParams);
             }
             $properties['options'] = $options;
+        }
+        if (isset($properties['baseUrl'])) {
+            $properties['baseUrl'] = RequestLog::url($properties['baseUrl']);
         }
 
         return $properties;

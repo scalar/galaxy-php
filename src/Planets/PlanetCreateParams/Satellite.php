@@ -8,14 +8,17 @@ use ScalarGalaxyNode\Core\Attributes\Optional;
 use ScalarGalaxyNode\Core\Attributes\Required;
 use ScalarGalaxyNode\Core\Concerns\SdkModel;
 use ScalarGalaxyNode\Core\Contracts\BaseModel;
+use ScalarGalaxyNode\Planets\PlanetCreateParams\Satellite\Orbit;
 use ScalarGalaxyNode\Planets\PlanetCreateParams\Satellite\Type;
 
 /**
+ * @phpstan-import-type OrbitShape from \ScalarGalaxyNode\Planets\PlanetCreateParams\Satellite\Orbit
+ *
  * @phpstan-type SatelliteShape = array{
  *   name: string,
  *   description?: string|null,
  *   diameter?: float|null,
- *   orbit?: mixed,
+ *   orbit?: null|Orbit|OrbitShape,
  *   type?: null|Type|value-of<Type>,
  * }
  */
@@ -37,7 +40,7 @@ final class Satellite implements BaseModel
     public ?float $diameter;
 
     #[Optional]
-    public mixed $orbit;
+    public ?Orbit $orbit;
 
     /** @var value-of<Type>|null $type */
     #[Optional(enum: Type::class)]
@@ -67,13 +70,14 @@ final class Satellite implements BaseModel
      *
      * You must use named parameters to construct any parameters with a default value.
      *
+     * @param Orbit|OrbitShape|null $orbit
      * @param Type|value-of<Type>|null $type
      */
     public static function with(
         string $name,
         ?string $description = null,
         ?float $diameter = null,
-        mixed $orbit = null,
+        Orbit|array|null $orbit = null,
         Type|string|null $type = null,
     ): self {
         $self = new self();
@@ -115,7 +119,10 @@ final class Satellite implements BaseModel
         return $self;
     }
 
-    public function withOrbit(mixed $orbit): self
+    /**
+     * @param Orbit|OrbitShape $orbit
+     */
+    public function withOrbit(Orbit|array $orbit): self
     {
         $self = clone $this;
         $self['orbit'] = $orbit;

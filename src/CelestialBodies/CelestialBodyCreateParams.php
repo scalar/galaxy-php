@@ -105,7 +105,11 @@ final class CelestialBodyCreateParams implements BaseModel
     #[Optional(list: 'string')]
     public ?array $tags;
 
-    /** @var value-of<Type>|null $type */
+    /**
+     * One of `terrestrial`, `gas_giant`, `ice_giant`, `dwarf`, `super_earth`, `moon`, `asteroid` or `comet`.
+     *
+     * @var value-of<Type>|null $type
+     */
     #[Optional(enum: Type::class)]
     public ?string $type;
 
@@ -318,6 +322,8 @@ final class CelestialBodyCreateParams implements BaseModel
     }
 
     /**
+     * One of `terrestrial`, `gas_giant`, `ice_giant`, `dwarf`, `super_earth`, `moon`, `asteroid` or `comet`.
+     *
      * @param Type|value-of<Type> $type
      */
     public function withType(Type|string $type): self

@@ -55,7 +55,7 @@ final class CelestialBodiesService implements CelestialBodiesContract
      * @param list<mixed> $satellites
      * @param string $successCallbackURL URL which gets invoked upon a successful operation
      * @param list<string> $tags
-     * @param Type|value-of<Type> $type
+     * @param Type|value-of<Type> $type one of `terrestrial`, `gas_giant`, `ice_giant`, `dwarf`, `super_earth`, `moon`, `asteroid` or `comet`
      * @param float $diameter Diameter in kilometers
      * @param Orbit|OrbitShape $orbit
      * @param RequestOpts|null $requestOptions
