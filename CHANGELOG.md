@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.0](https://github.com/scalar/galaxy-php/compare/v0.2.0...v0.3.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **api:** 5 breaking changes to the SDK surface.
+    - enum-values `post /celestial-bodies body.type` — enum values differ (breaking: new enum value; breaks exhaustive switches and matches)
+    - request-shape `post /celestial-bodies body.orbit` — untyped on one side only (review: direction-dependent; read the hunk)
+    - response-shape `post /celestial-bodies→|CelestialBodies\CelestialBody\Satellite.orbit` — untyped on one side only (review: direction-dependent; read the hunk)
+    - …and 2 more breaking changes (see the commit body)
+
+### Features
+
+* **api:** update SDK surface (9 changes) ([cce38ae](https://github.com/scalar/galaxy-php/commit/cce38ae36db63e569e0bb077248b9f2466700dd1))
+
+
+### Chores
+
+* **api:** update SDK repository content ([0783b02](https://github.com/scalar/galaxy-php/commit/0783b021757559cf88c5b31dedf061366b5b5cb4))
+
 ## [0.2.0](https://github.com/scalar/galaxy-php/compare/v0.1.0...v0.2.0) (2026-12-02)
 
 
