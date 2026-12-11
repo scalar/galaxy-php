@@ -2,7 +2,7 @@ name: PHP SDK Release
 
 on:
   # Manual re-publish only: the automated publish for each release runs as the `publish` job
-  # inside release-please.yml, in the same run that cuts the tag (dispatching a workflow here
+  # inside release-please.yml, which runs on the published release (dispatching a workflow here
   # instead would resolve it on the repository's default branch only, which breaks releasing
   # from any other release line). Dispatch this workflow at an existing release tag to re-run
   # a failed or skipped publish. A dispatched run is top-level, so OIDC trusted-publisher
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: shivammathur/setup-php@f3e473d116dcccaddc5834248c87452386958240 # 2.37.2
         with:
-          php-version: "8.1"
+          php-version: "8.2"
       # The released composer.json is what Packagist reads for this version, so it is held to
       # Composer's publish checks here, with warnings failing the run, before Packagist is told
       # about the tag.

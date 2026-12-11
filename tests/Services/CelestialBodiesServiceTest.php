@@ -19,7 +19,7 @@ final class CelestialBodiesServiceTest extends SmokeTestCase
             'create',
             '/celestial-bodies',
             static function (Client $client): void {
-                $client->celestialBodies->create(name: 'Mars');
+                $client->celestialBodies->create(name: 'Phobos');
             },
         );
     }
@@ -32,10 +32,10 @@ final class CelestialBodiesServiceTest extends SmokeTestCase
             '/celestial-bodies',
             static function (Client $client): void {
                 $client->celestialBodies->create(
-                    name: 'Mars',
+                    name: 'Phobos',
                     atmosphere: [[]],
                     creator: ['name' => 'Marc'],
-                    description: 'The red planet',
+                    description: 'Phobos is the larger and innermost of the two moons of Mars.',
                     discoveredAt: new \DateTimeImmutable(
                         '1610-01-07T00:00:00Z',
                     ),
@@ -51,7 +51,7 @@ final class CelestialBodiesServiceTest extends SmokeTestCase
                     satellites: [['name' => 'Phobos']],
                     successCallbackURL: 'https://example.com/webhook',
                     tags: [''],
-                    type: 'terrestrial',
+                    type: 'moon',
                     diameter: 22.2,
                     orbit: [
                         'planet' => ['name' => 'Mars'],
